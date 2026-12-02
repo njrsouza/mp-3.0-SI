@@ -1,0 +1,7 @@
+,tempo_cliente_meses,mensalidade_rs,atrasos_6m,chamados_30d,chamados_60d,chamados_90d
+tempo_cliente_meses,1.0,0.016,0.025,-0.135,-0.184,-0.189
+mensalidade_rs,0.016,1.0,-0.003,0.126,0.167,0.201
+atrasos_6m,0.025,-0.003,1.0,-0.015,-0.008,-0.011
+chamados_30d,-0.135,0.126,-0.015,1.0,0.747,0.622
+chamados_60d,-0.184,0.167,-0.008,0.747,1.0,0.83
+chamados_90d,-0.189,0.201,-0.011,0.622,0.83,1.0

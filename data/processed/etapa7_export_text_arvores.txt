@@ -1,0 +1,85 @@
+=== ÁRVORE DE DECISÃO EXPLICADORA — K-PROTOTYPES ===
+|--- fibra_optica <= 0.50
+|   |--- chamados_90d <= 1.50
+|   |   |--- chamados_30d <= 0.50
+|   |   |   |--- class: 2
+|   |   |--- chamados_30d >  0.50
+|   |   |   |--- class: 3
+|   |--- chamados_90d >  1.50
+|   |   |--- chamados_60d <= 0.50
+|   |   |   |--- class: 2
+|   |   |--- chamados_60d >  0.50
+|   |   |   |--- class: 3
+|--- fibra_optica >  0.50
+|   |--- chamados_60d <= 1.50
+|   |   |--- tipo_contrato_Mensal <= 0.50
+|   |   |   |--- debito_automatico <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- debito_automatico >  0.50
+|   |   |   |   |--- class: 1
+|   |   |--- tipo_contrato_Mensal >  0.50
+|   |   |   |--- class: 0
+|   |--- chamados_60d >  1.50
+|   |   |--- chamados_30d <= 1.50
+|   |   |   |--- chamados_90d <= 3.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- chamados_90d >  3.50
+|   |   |   |   |--- class: 4
+|   |   |--- chamados_30d >  1.50
+|   |   |   |--- class: 4
+
+
+=== ÁRVORE DE DECISÃO EXPLICADORA — K-MEANS NUMÉRICO ===
+|--- chamados_60d <= 1.50
+|   |--- chamados_90d <= 2.50
+|   |   |--- class: 1
+|   |--- chamados_90d >  2.50
+|   |   |--- class: 1
+|--- chamados_60d >  1.50
+|   |--- chamados_30d <= 0.50
+|   |   |--- chamados_90d <= 2.50
+|   |   |   |--- class: 1
+|   |   |--- chamados_90d >  2.50
+|   |   |   |--- class: 0
+|   |--- chamados_30d >  0.50
+|   |   |--- class: 0
+
+
+=== ÁRVORE DE DECISÃO EXPLICADORA — DBSCAN MISTO GOWER ===
+|--- tipo_contrato_Mensal <= 0.50
+|   |--- forma_pagamento_Pix <= 0.50
+|   |   |--- tipo_contrato_Bienal <= 0.50
+|   |   |   |--- debito_automatico <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- debito_automatico >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- tipo_contrato_Bienal >  0.50
+|   |   |   |--- forma_pagamento_Boleto <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- forma_pagamento_Boleto >  0.50
+|   |   |   |   |--- class: 0
+|   |--- forma_pagamento_Pix >  0.50
+|   |   |--- class: 0
+|--- tipo_contrato_Mensal >  0.50
+|   |--- forma_pagamento_Boleto <= 0.50
+|   |   |--- forma_pagamento_Cartão <= 0.50
+|   |   |   |--- fibra_optica <= 0.50
+|   |   |   |   |--- class: 2
+|   |   |   |--- fibra_optica >  0.50
+|   |   |   |   |--- class: 4
+|   |   |--- forma_pagamento_Cartão >  0.50
+|   |   |   |--- debito_automatico <= 0.50
+|   |   |   |   |--- class: 11
+|   |   |   |--- debito_automatico >  0.50
+|   |   |   |   |--- class: 3
+|   |--- forma_pagamento_Boleto >  0.50
+|   |   |--- fibra_optica <= 0.50
+|   |   |   |--- debito_automatico <= 0.50
+|   |   |   |   |--- class: 5
+|   |   |   |--- debito_automatico >  0.50
+|   |   |   |   |--- class: 7
+|   |   |--- fibra_optica >  0.50
+|   |   |   |--- debito_automatico <= 0.50
+|   |   |   |   |--- class: 9
+|   |   |   |--- debito_automatico >  0.50
+|   |   |   |   |--- class: 0

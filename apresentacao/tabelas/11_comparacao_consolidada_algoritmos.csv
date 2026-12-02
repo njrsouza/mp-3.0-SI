@@ -1,0 +1,7 @@
+modelo,modelo_curto,n_clusters,noise_pct,min_cluster_pct,max_cluster_pct,silhouette_gower,intra_gower,inter_gower,ratio_gower,silhouette_numeric_6d,calinski_harabasz_mixed,davies_bouldin_mixed,numeric_r2,categorical_cramers_v_mean
+K-Means Numérico (k=2),KM Num (k=2),2,0.0,30.16,69.84,0.1121,0.3124,0.3544,1.1346,0.2807,1390.32,1.7192,0.2799,0.0628
+K-Means Misto OHE (k=2),KM Misto (k=2),2,0.0,31.71,68.29,0.1132,0.3117,0.3542,1.1365,0.2757,1391.44,1.7406,0.2796,0.0742
+"K-Prototypes Selecionado (k=5, γ=1.5)","K-Proto (k=5, γ=1.5)",5,0.0,15.41,25.54,0.1141,0.2437,0.3529,1.4482,0.1211,745.49,2.1692,0.4308,0.4323
+"K-Prototypes Aula (k=5, γ=1.0)",K-Proto (γ=1.0),5,0.0,16.16,25.3,0.0909,0.2516,0.3505,1.393,0.1482,785.06,2.0453,0.457,0.3647
+"DBSCAN Misto Gower (eps=0.06, minPts=50)",DBSCAN Gower,18,35.95,1.23,9.59,0.5365,0.0879,0.314,3.5719,-0.1031,122.2,2.8545,0.2024,1.0
+"DBSCAN Numérico 6D (eps=1.2, minPts=20)",DBSCAN Num 6D,3,6.99,7.96,56.05,0.0555,0.3072,0.3368,1.0966,0.1461,548.63,2.6079,0.2581,0.0517

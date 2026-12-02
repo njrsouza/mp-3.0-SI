@@ -1,0 +1,534 @@
+{
+  "kprototypes_tree": {
+    "full_tree": {
+      "config": "Sem poda (completa)",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.0,
+      "n_leaves": 475,
+      "depth_real": 16,
+      "train_acc": 1.0,
+      "cv_acc_mean": 0.8941,
+      "cv_acc_std": 0.0088,
+      "train_f1_macro": 1.0
+    },
+    "selected_tree": {
+      "config": "Pré+Pós (alpha=0.0098)",
+      "max_depth": 6,
+      "min_samples_leaf": 30,
+      "ccp_alpha": 0.009822,
+      "n_leaves": 10,
+      "depth_real": 4,
+      "train_acc": 0.7783,
+      "cv_acc_mean": 0.7848,
+      "cv_acc_std": 0.0229,
+      "train_f1_macro": 0.7727
+    },
+    "n_rules": 10,
+    "top_features": [
+      {
+        "variavel": "fibra_optica",
+        "importancia_gini": 0.37677452865664735
+      },
+      {
+        "variavel": "chamados_90d",
+        "importancia_gini": 0.21726473788061298
+      },
+      {
+        "variavel": "chamados_60d",
+        "importancia_gini": 0.21635319247865947
+      },
+      {
+        "variavel": "chamados_30d",
+        "importancia_gini": 0.08352584031720413
+      },
+      {
+        "variavel": "tipo_contrato_Mensal",
+        "importancia_gini": 0.08054538815888966
+      }
+    ],
+    "rules": [
+      {
+        "regra_id": "R01",
+        "cluster_predito": "Cluster 1",
+        "profundidade": 3,
+        "n_clientes": 960,
+        "cobertura_pct": 19.29,
+        "pureza_pct": 80.62,
+        "condicoes_se": "chamados_60d <= 1.50 E fibra_optica == Sim E tipo_contrato == 'Mensal'",
+        "regra_se_entao": "SE chamados_60d <= 1.50 E fibra_optica == Sim E tipo_contrato == 'Mensal' ENTÃO Cluster 1",
+        "distribuicao_folha": "{\"Cluster 1\": 774, \"Cluster 2\": 152, \"Cluster 3\": 11, \"Cluster 4\": 13, \"Cluster 5\": 10}"
+      },
+      {
+        "regra_id": "R02",
+        "cluster_predito": "Cluster 1",
+        "profundidade": 4,
+        "n_clientes": 383,
+        "cobertura_pct": 7.7,
+        "pureza_pct": 53.79,
+        "condicoes_se": "chamados_60d <= 1.50 E fibra_optica == Sim E tipo_contrato != 'Mensal' E debito_automatico == Não",
+        "regra_se_entao": "SE chamados_60d <= 1.50 E fibra_optica == Sim E tipo_contrato != 'Mensal' E debito_automatico == Não ENTÃO Cluster 1",
+        "distribuicao_folha": "{\"Cluster 1\": 206, \"Cluster 2\": 161, \"Cluster 3\": 10, \"Cluster 4\": 2, \"Cluster 5\": 4}"
+      },
+      {
+        "regra_id": "R03",
+        "cluster_predito": "Cluster 2",
+        "profundidade": 4,
+        "n_clientes": 457,
+        "cobertura_pct": 9.18,
+        "pureza_pct": 41.79,
+        "condicoes_se": "chamados_60d > 1.50 E chamados_30d <= 1.50 E chamados_90d <= 3.50 E fibra_optica == Sim",
+        "regra_se_entao": "SE chamados_60d > 1.50 E chamados_30d <= 1.50 E chamados_90d <= 3.50 E fibra_optica == Sim ENTÃO Cluster 2",
+        "distribuicao_folha": "{\"Cluster 1\": 117, \"Cluster 2\": 191, \"Cluster 3\": 0, \"Cluster 4\": 20, \"Cluster 5\": 129}"
+      },
+      {
+        "regra_id": "R04",
+        "cluster_predito": "Cluster 2",
+        "profundidade": 4,
+        "n_clientes": 412,
+        "cobertura_pct": 8.28,
+        "pureza_pct": 82.77,
+        "condicoes_se": "chamados_60d <= 1.50 E fibra_optica == Sim E tipo_contrato != 'Mensal' E debito_automatico == Sim",
+        "regra_se_entao": "SE chamados_60d <= 1.50 E fibra_optica == Sim E tipo_contrato != 'Mensal' E debito_automatico == Sim ENTÃO Cluster 2",
+        "distribuicao_folha": "{\"Cluster 1\": 70, \"Cluster 2\": 341, \"Cluster 3\": 1, \"Cluster 4\": 0, \"Cluster 5\": 0}"
+      },
+      {
+        "regra_id": "R05",
+        "cluster_predito": "Cluster 3",
+        "profundidade": 3,
+        "n_clientes": 1102,
+        "cobertura_pct": 22.15,
+        "pureza_pct": 94.19,
+        "condicoes_se": "chamados_90d <= 1.50 E chamados_30d <= 0.50 E fibra_optica == Não",
+        "regra_se_entao": "SE chamados_90d <= 1.50 E chamados_30d <= 0.50 E fibra_optica == Não ENTÃO Cluster 3",
+        "distribuicao_folha": "{\"Cluster 1\": 13, \"Cluster 2\": 26, \"Cluster 3\": 1038, \"Cluster 4\": 25, \"Cluster 5\": 0}"
+      },
+      {
+        "regra_id": "R06",
+        "cluster_predito": "Cluster 3",
+        "profundidade": 3,
+        "n_clientes": 61,
+        "cobertura_pct": 1.23,
+        "pureza_pct": 80.33,
+        "condicoes_se": "chamados_90d > 1.50 E chamados_60d <= 0.50 E fibra_optica == Não",
+        "regra_se_entao": "SE chamados_90d > 1.50 E chamados_60d <= 0.50 E fibra_optica == Não ENTÃO Cluster 3",
+        "distribuicao_folha": "{\"Cluster 1\": 1, \"Cluster 2\": 6, \"Cluster 3\": 49, \"Cluster 4\": 5, \"Cluster 5\": 0}"
+      },
+      {
+        "regra_id": "R07",
+        "cluster_predito": "Cluster 4",
+        "profundidade": 3,
+        "n_clientes": 770,
+        "cobertura_pct": 15.47,
+        "pureza_pct": 76.23,
+        "condicoes_se": "chamados_90d > 1.50 E chamados_60d > 0.50 E fibra_optica == Não",
+        "regra_se_entao": "SE chamados_90d > 1.50 E chamados_60d > 0.50 E fibra_optica == Não ENTÃO Cluster 4",
+        "distribuicao_folha": "{\"Cluster 1\": 3, \"Cluster 2\": 24, \"Cluster 3\": 77, \"Cluster 4\": 587, \"Cluster 5\": 79}"
+      },
+      {
+        "regra_id": "R08",
+        "cluster_predito": "Cluster 4",
+        "profundidade": 3,
+        "n_clientes": 217,
+        "cobertura_pct": 4.36,
+        "pureza_pct": 52.53,
+        "condicoes_se": "chamados_90d <= 1.50 E chamados_30d > 0.50 E fibra_optica == Não",
+        "regra_se_entao": "SE chamados_90d <= 1.50 E chamados_30d > 0.50 E fibra_optica == Não ENTÃO Cluster 4",
+        "distribuicao_folha": "{\"Cluster 1\": 3, \"Cluster 2\": 15, \"Cluster 3\": 85, \"Cluster 4\": 114, \"Cluster 5\": 0}"
+      },
+      {
+        "regra_id": "R09",
+        "cluster_predito": "Cluster 5",
+        "profundidade": 3,
+        "n_clientes": 430,
+        "cobertura_pct": 8.64,
+        "pureza_pct": 95.58,
+        "condicoes_se": "chamados_60d > 1.50 E chamados_30d > 1.50 E fibra_optica == Sim",
+        "regra_se_entao": "SE chamados_60d > 1.50 E chamados_30d > 1.50 E fibra_optica == Sim ENTÃO Cluster 5",
+        "distribuicao_folha": "{\"Cluster 1\": 0, \"Cluster 2\": 18, \"Cluster 3\": 0, \"Cluster 4\": 1, \"Cluster 5\": 411}"
+      },
+      {
+        "regra_id": "R10",
+        "cluster_predito": "Cluster 5",
+        "profundidade": 4,
+        "n_clientes": 184,
+        "cobertura_pct": 3.7,
+        "pureza_pct": 88.04,
+        "condicoes_se": "chamados_60d > 1.50 E chamados_30d <= 1.50 E chamados_90d > 3.50 E fibra_optica == Sim",
+        "regra_se_entao": "SE chamados_60d > 1.50 E chamados_30d <= 1.50 E chamados_90d > 3.50 E fibra_optica == Sim ENTÃO Cluster 5",
+        "distribuicao_folha": "{\"Cluster 1\": 4, \"Cluster 2\": 18, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 162}"
+      }
+    ]
+  },
+  "kmeans_tree": {
+    "full_tree": {
+      "config": "Sem poda (completa)",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.0,
+      "n_leaves": 55,
+      "depth_real": 9,
+      "train_acc": 1.0,
+      "cv_acc_mean": 0.9906,
+      "cv_acc_std": 0.003,
+      "train_f1_macro": 1.0
+    },
+    "selected_tree": {
+      "config": "Pré+Pós (alpha=0.0131)",
+      "max_depth": 6,
+      "min_samples_leaf": 30,
+      "ccp_alpha": 0.013115,
+      "n_leaves": 5,
+      "depth_real": 3,
+      "train_acc": 0.9666,
+      "cv_acc_mean": 0.9743,
+      "cv_acc_std": 0.0077,
+      "train_f1_macro": 0.9599
+    },
+    "n_rules": 5,
+    "top_features": [
+      {
+        "variavel": "chamados_60d",
+        "importancia_gini": 0.8307623606245111
+      },
+      {
+        "variavel": "chamados_90d",
+        "importancia_gini": 0.0913502008988672
+      },
+      {
+        "variavel": "chamados_30d",
+        "importancia_gini": 0.07788743847662166
+      },
+      {
+        "variavel": "tempo_cliente_meses",
+        "importancia_gini": 0.0
+      },
+      {
+        "variavel": "mensalidade_rs",
+        "importancia_gini": 0.0
+      }
+    ],
+    "rules": [
+      {
+        "regra_id": "R01",
+        "cluster_predito": "Cluster 1",
+        "profundidade": 2,
+        "n_clientes": 1285,
+        "cobertura_pct": 25.82,
+        "pureza_pct": 98.29,
+        "condicoes_se": "chamados_60d > 1.50 E chamados_30d > 0.50",
+        "regra_se_entao": "SE chamados_60d > 1.50 E chamados_30d > 0.50 ENTÃO Cluster 1",
+        "distribuicao_folha": "{\"Cluster 1\": 1263, \"Cluster 2\": 22}"
+      },
+      {
+        "regra_id": "R02",
+        "cluster_predito": "Cluster 1",
+        "profundidade": 3,
+        "n_clientes": 150,
+        "cobertura_pct": 3.01,
+        "pureza_pct": 81.33,
+        "condicoes_se": "chamados_60d > 1.50 E chamados_30d <= 0.50 E chamados_90d > 2.50",
+        "regra_se_entao": "SE chamados_60d > 1.50 E chamados_30d <= 0.50 E chamados_90d > 2.50 ENTÃO Cluster 1",
+        "distribuicao_folha": "{\"Cluster 1\": 122, \"Cluster 2\": 28}"
+      },
+      {
+        "regra_id": "R03",
+        "cluster_predito": "Cluster 2",
+        "profundidade": 2,
+        "n_clientes": 3174,
+        "cobertura_pct": 63.79,
+        "pureza_pct": 99.43,
+        "condicoes_se": "chamados_60d <= 1.50 E chamados_90d <= 2.50",
+        "regra_se_entao": "SE chamados_60d <= 1.50 E chamados_90d <= 2.50 ENTÃO Cluster 2",
+        "distribuicao_folha": "{\"Cluster 1\": 18, \"Cluster 2\": 3156}"
+      },
+      {
+        "regra_id": "R04",
+        "cluster_predito": "Cluster 2",
+        "profundidade": 2,
+        "n_clientes": 231,
+        "cobertura_pct": 4.64,
+        "pureza_pct": 57.58,
+        "condicoes_se": "chamados_60d <= 1.50 E chamados_90d > 2.50",
+        "regra_se_entao": "SE chamados_60d <= 1.50 E chamados_90d > 2.50 ENTÃO Cluster 2",
+        "distribuicao_folha": "{\"Cluster 1\": 98, \"Cluster 2\": 133}"
+      },
+      {
+        "regra_id": "R05",
+        "cluster_predito": "Cluster 2",
+        "profundidade": 3,
+        "n_clientes": 136,
+        "cobertura_pct": 2.73,
+        "pureza_pct": 100.0,
+        "condicoes_se": "chamados_60d > 1.50 E chamados_30d <= 0.50 E chamados_90d <= 2.50",
+        "regra_se_entao": "SE chamados_60d > 1.50 E chamados_30d <= 0.50 E chamados_90d <= 2.50 ENTÃO Cluster 2",
+        "distribuicao_folha": "{\"Cluster 1\": 0, \"Cluster 2\": 136}"
+      }
+    ]
+  },
+  "dbscan_gower_tree": {
+    "full_tree": {
+      "config": "Sem poda (completa)",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "ccp_alpha": 0.0,
+      "n_leaves": 292,
+      "depth_real": 15,
+      "train_acc": 1.0,
+      "cv_acc_mean": 0.9325,
+      "cv_acc_std": 0.0044,
+      "train_f1_macro": 1.0
+    },
+    "selected_tree": {
+      "config": "Pré-poda (depth=4)",
+      "max_depth": 4,
+      "min_samples_leaf": 30,
+      "ccp_alpha": 0.0,
+      "n_leaves": 13,
+      "depth_real": 4,
+      "train_acc": 0.6811,
+      "cv_acc_mean": 0.6785,
+      "cv_acc_std": 0.0134,
+      "train_f1_macro": 0.3483
+    },
+    "n_rules": 13,
+    "top_features": [
+      {
+        "variavel": "debito_automatico",
+        "importancia_gini": 0.2725018945455476
+      },
+      {
+        "variavel": "fibra_optica",
+        "importancia_gini": 0.23592129392347796
+      },
+      {
+        "variavel": "tipo_contrato_Mensal",
+        "importancia_gini": 0.16735260242974676
+      },
+      {
+        "variavel": "forma_pagamento_Boleto",
+        "importancia_gini": 0.14233585390297138
+      },
+      {
+        "variavel": "forma_pagamento_Cartão",
+        "importancia_gini": 0.09040387995168878
+      }
+    ],
+    "rules": [
+      {
+        "regra_id": "R01",
+        "cluster_predito": "Cluster 11",
+        "profundidade": 4,
+        "n_clientes": 495,
+        "cobertura_pct": 9.95,
+        "pureza_pct": 48.69,
+        "condicoes_se": "tipo_contrato == 'Mensal' E forma_pagamento != 'Boleto' E forma_pagamento == 'Cartão' E debito_automatico == Não",
+        "regra_se_entao": "SE tipo_contrato == 'Mensal' E forma_pagamento != 'Boleto' E forma_pagamento == 'Cartão' E debito_automatico == Não ENTÃO Cluster 11",
+        "distribuicao_folha": "{\"Ruído (-1)\": 45, \"Cluster 1\": 209, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 241, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R02",
+        "cluster_predito": "Cluster 2",
+        "profundidade": 4,
+        "n_clientes": 305,
+        "cobertura_pct": 6.13,
+        "pureza_pct": 74.75,
+        "condicoes_se": "tipo_contrato == 'Mensal' E forma_pagamento != 'Boleto' E forma_pagamento != 'Cartão' E fibra_optica == Não",
+        "regra_se_entao": "SE tipo_contrato == 'Mensal' E forma_pagamento != 'Boleto' E forma_pagamento != 'Cartão' E fibra_optica == Não ENTÃO Cluster 2",
+        "distribuicao_folha": "{\"Ruído (-1)\": 77, \"Cluster 1\": 0, \"Cluster 2\": 228, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R03",
+        "cluster_predito": "Cluster 3",
+        "profundidade": 4,
+        "n_clientes": 456,
+        "cobertura_pct": 9.16,
+        "pureza_pct": 48.25,
+        "condicoes_se": "tipo_contrato == 'Mensal' E forma_pagamento != 'Boleto' E forma_pagamento == 'Cartão' E debito_automatico == Sim",
+        "regra_se_entao": "SE tipo_contrato == 'Mensal' E forma_pagamento != 'Boleto' E forma_pagamento == 'Cartão' E debito_automatico == Sim ENTÃO Cluster 3",
+        "distribuicao_folha": "{\"Ruído (-1)\": 56, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 220, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 180, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R04",
+        "cluster_predito": "Cluster 4",
+        "profundidade": 4,
+        "n_clientes": 388,
+        "cobertura_pct": 7.8,
+        "pureza_pct": 73.2,
+        "condicoes_se": "tipo_contrato == 'Mensal' E forma_pagamento != 'Boleto' E forma_pagamento != 'Cartão' E fibra_optica == Sim",
+        "regra_se_entao": "SE tipo_contrato == 'Mensal' E forma_pagamento != 'Boleto' E forma_pagamento != 'Cartão' E fibra_optica == Sim ENTÃO Cluster 4",
+        "distribuicao_folha": "{\"Ruído (-1)\": 104, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 284, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R05",
+        "cluster_predito": "Cluster 5",
+        "profundidade": 4,
+        "n_clientes": 386,
+        "cobertura_pct": 7.76,
+        "pureza_pct": 96.89,
+        "condicoes_se": "tipo_contrato == 'Mensal' E forma_pagamento == 'Boleto' E fibra_optica == Não E debito_automatico == Não",
+        "regra_se_entao": "SE tipo_contrato == 'Mensal' E forma_pagamento == 'Boleto' E fibra_optica == Não E debito_automatico == Não ENTÃO Cluster 5",
+        "distribuicao_folha": "{\"Ruído (-1)\": 12, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 374, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R06",
+        "cluster_predito": "Cluster 7",
+        "profundidade": 4,
+        "n_clientes": 114,
+        "cobertura_pct": 2.29,
+        "pureza_pct": 87.72,
+        "condicoes_se": "tipo_contrato == 'Mensal' E forma_pagamento == 'Boleto' E fibra_optica == Não E debito_automatico == Sim",
+        "regra_se_entao": "SE tipo_contrato == 'Mensal' E forma_pagamento == 'Boleto' E fibra_optica == Não E debito_automatico == Sim ENTÃO Cluster 7",
+        "distribuicao_folha": "{\"Ruído (-1)\": 14, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 100, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R07",
+        "cluster_predito": "Cluster 9",
+        "profundidade": 4,
+        "n_clientes": 493,
+        "cobertura_pct": 9.91,
+        "pureza_pct": 96.75,
+        "condicoes_se": "tipo_contrato == 'Mensal' E forma_pagamento == 'Boleto' E fibra_optica == Sim E debito_automatico == Não",
+        "regra_se_entao": "SE tipo_contrato == 'Mensal' E forma_pagamento == 'Boleto' E fibra_optica == Sim E debito_automatico == Não ENTÃO Cluster 9",
+        "distribuicao_folha": "{\"Ruído (-1)\": 16, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 477, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R08",
+        "cluster_predito": "Ruído (-1)",
+        "profundidade": 2,
+        "n_clientes": 577,
+        "cobertura_pct": 11.6,
+        "pureza_pct": 100.0,
+        "condicoes_se": "tipo_contrato != 'Mensal' E forma_pagamento == 'Pix'",
+        "regra_se_entao": "SE tipo_contrato != 'Mensal' E forma_pagamento == 'Pix' ENTÃO Ruído (-1)",
+        "distribuicao_folha": "{\"Ruído (-1)\": 577, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R09",
+        "cluster_predito": "Ruído (-1)",
+        "profundidade": 4,
+        "n_clientes": 484,
+        "cobertura_pct": 9.73,
+        "pureza_pct": 31.2,
+        "condicoes_se": "tipo_contrato != 'Mensal' E forma_pagamento != 'Pix' E tipo_contrato != 'Bienal' E debito_automatico == Sim",
+        "regra_se_entao": "SE tipo_contrato != 'Mensal' E forma_pagamento != 'Pix' E tipo_contrato != 'Bienal' E debito_automatico == Sim ENTÃO Ruído (-1)",
+        "distribuicao_folha": "{\"Ruído (-1)\": 151, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 115, \"Cluster 13\": 0, \"Cluster 14\": 148, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 70}"
+      },
+      {
+        "regra_id": "R10",
+        "cluster_predito": "Ruído (-1)",
+        "profundidade": 4,
+        "n_clientes": 404,
+        "cobertura_pct": 8.12,
+        "pureza_pct": 60.4,
+        "condicoes_se": "tipo_contrato != 'Mensal' E forma_pagamento != 'Pix' E tipo_contrato == 'Bienal' E forma_pagamento == 'Boleto'",
+        "regra_se_entao": "SE tipo_contrato != 'Mensal' E forma_pagamento != 'Pix' E tipo_contrato == 'Bienal' E forma_pagamento == 'Boleto' ENTÃO Ruído (-1)",
+        "distribuicao_folha": "{\"Ruído (-1)\": 244, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 99, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 61, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R11",
+        "cluster_predito": "Ruído (-1)",
+        "profundidade": 4,
+        "n_clientes": 389,
+        "cobertura_pct": 7.82,
+        "pureza_pct": 46.02,
+        "condicoes_se": "tipo_contrato != 'Mensal' E forma_pagamento != 'Pix' E tipo_contrato != 'Bienal' E debito_automatico == Não",
+        "regra_se_entao": "SE tipo_contrato != 'Mensal' E forma_pagamento != 'Pix' E tipo_contrato != 'Bienal' E debito_automatico == Não ENTÃO Ruído (-1)",
+        "distribuicao_folha": "{\"Ruído (-1)\": 179, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 99, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 111, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R12",
+        "cluster_predito": "Ruído (-1)",
+        "profundidade": 4,
+        "n_clientes": 356,
+        "cobertura_pct": 7.15,
+        "pureza_pct": 51.97,
+        "condicoes_se": "tipo_contrato != 'Mensal' E forma_pagamento != 'Pix' E tipo_contrato == 'Bienal' E forma_pagamento != 'Boleto'",
+        "regra_se_entao": "SE tipo_contrato != 'Mensal' E forma_pagamento != 'Pix' E tipo_contrato == 'Bienal' E forma_pagamento != 'Boleto' ENTÃO Ruído (-1)",
+        "distribuicao_folha": "{\"Ruído (-1)\": 185, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 91, \"Cluster 16\": 80, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      },
+      {
+        "regra_id": "R13",
+        "cluster_predito": "Ruído (-1)",
+        "profundidade": 4,
+        "n_clientes": 129,
+        "cobertura_pct": 2.59,
+        "pureza_pct": 100.0,
+        "condicoes_se": "tipo_contrato == 'Mensal' E forma_pagamento == 'Boleto' E fibra_optica == Sim E debito_automatico == Sim",
+        "regra_se_entao": "SE tipo_contrato == 'Mensal' E forma_pagamento == 'Boleto' E fibra_optica == Sim E debito_automatico == Sim ENTÃO Ruído (-1)",
+        "distribuicao_folha": "{\"Ruído (-1)\": 129, \"Cluster 1\": 0, \"Cluster 2\": 0, \"Cluster 3\": 0, \"Cluster 4\": 0, \"Cluster 5\": 0, \"Cluster 6\": 0, \"Cluster 7\": 0, \"Cluster 8\": 0, \"Cluster 9\": 0, \"Cluster 10\": 0, \"Cluster 11\": 0, \"Cluster 12\": 0, \"Cluster 13\": 0, \"Cluster 14\": 0, \"Cluster 15\": 0, \"Cluster 16\": 0, \"Cluster 17\": 0, \"Cluster 18\": 0}"
+      }
+    ]
+  },
+  "dbscan_outliers_tree": {
+    "selected_tree": {
+      "config": "Pré+Pós (alpha=0.0058)",
+      "max_depth": 6,
+      "min_samples_leaf": 30,
+      "ccp_alpha": 0.005839,
+      "n_leaves": 5,
+      "depth_real": 3,
+      "train_acc": 0.9494,
+      "cv_acc_mean": 0.951,
+      "cv_acc_std": 0.0073,
+      "train_f1_macro": 0.8259
+    },
+    "rules": [
+      {
+        "regra_id": "R01",
+        "cluster_predito": "Cluster Denso",
+        "profundidade": 2,
+        "n_clientes": 4352,
+        "cobertura_pct": 87.46,
+        "pureza_pct": 96.67,
+        "condicoes_se": "chamados_60d <= 2.50 E atrasos_6m <= 3.50",
+        "regra_se_entao": "SE chamados_60d <= 2.50 E atrasos_6m <= 3.50 ENTÃO Cluster Denso",
+        "distribuicao_folha": "{\"Cluster Denso\": 4207, \"Outlier / Ruído (-1)\": 145}"
+      },
+      {
+        "regra_id": "R02",
+        "cluster_predito": "Cluster Denso",
+        "profundidade": 3,
+        "n_clientes": 336,
+        "cobertura_pct": 6.75,
+        "pureza_pct": 74.4,
+        "condicoes_se": "chamados_60d > 2.50 E chamados_30d <= 2.50 E chamados_90d <= 4.50",
+        "regra_se_entao": "SE chamados_60d > 2.50 E chamados_30d <= 2.50 E chamados_90d <= 4.50 ENTÃO Cluster Denso",
+        "distribuicao_folha": "{\"Cluster Denso\": 250, \"Outlier / Ruído (-1)\": 86}"
+      },
+      {
+        "regra_id": "R03",
+        "cluster_predito": "Outlier / Ruído (-1)",
+        "profundidade": 2,
+        "n_clientes": 125,
+        "cobertura_pct": 2.51,
+        "pureza_pct": 100.0,
+        "condicoes_se": "chamados_60d > 2.50 E chamados_30d > 2.50",
+        "regra_se_entao": "SE chamados_60d > 2.50 E chamados_30d > 2.50 ENTÃO Outlier / Ruído (-1)",
+        "distribuicao_folha": "{\"Cluster Denso\": 0, \"Outlier / Ruído (-1)\": 125}"
+      },
+      {
+        "regra_id": "R04",
+        "cluster_predito": "Outlier / Ruído (-1)",
+        "profundidade": 3,
+        "n_clientes": 107,
+        "cobertura_pct": 2.15,
+        "pureza_pct": 80.37,
+        "condicoes_se": "chamados_60d > 2.50 E chamados_30d <= 2.50 E chamados_90d > 4.50",
+        "regra_se_entao": "SE chamados_60d > 2.50 E chamados_30d <= 2.50 E chamados_90d > 4.50 ENTÃO Outlier / Ruído (-1)",
+        "distribuicao_folha": "{\"Cluster Denso\": 21, \"Outlier / Ruído (-1)\": 86}"
+      },
+      {
+        "regra_id": "R05",
+        "cluster_predito": "Outlier / Ruído (-1)",
+        "profundidade": 2,
+        "n_clientes": 56,
+        "cobertura_pct": 1.13,
+        "pureza_pct": 100.0,
+        "condicoes_se": "chamados_60d <= 2.50 E atrasos_6m > 3.50",
+        "regra_se_entao": "SE chamados_60d <= 2.50 E atrasos_6m > 3.50 ENTÃO Outlier / Ruído (-1)",
+        "distribuicao_folha": "{\"Cluster Denso\": 0, \"Outlier / Ruído (-1)\": 56}"
+      }
+    ]
+  }
+}

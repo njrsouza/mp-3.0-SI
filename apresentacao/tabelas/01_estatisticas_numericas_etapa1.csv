@@ -1,0 +1,7 @@
+variavel,min_original,q1_original,mediana_original,media_original,desvio_padrao_original,q3_original,max_original,amplitude_original,assimetria_skew,media_padronizada,desvio_padrao_padronizado
+tempo_cliente_meses,2.0,13.0,21.0,24.78,15.5,33.0,72.0,70.0,0.997,-0.0,1.0
+mensalidade_rs,49.9,67.0,86.09,83.41,18.31,98.4,136.42,86.52,-0.108,-0.0,1.0
+atrasos_6m,0.0,0.0,1.0,1.05,0.95,2.0,5.0,5.0,0.706,0.0,1.0
+chamados_30d,0.0,0.0,0.0,0.58,0.8,1.0,7.0,7.0,1.552,0.0,1.0
+chamados_60d,0.0,0.0,1.0,1.14,1.13,2.0,9.0,9.0,1.109,-0.0,1.0
+chamados_90d,0.0,1.0,1.0,1.71,1.43,2.0,10.0,10.0,0.982,-0.0,1.0

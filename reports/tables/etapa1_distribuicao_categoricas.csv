@@ -1,0 +1,11 @@
+variavel,tipo,categoria,contagem,percentual
+tipo_contrato,Categórica,Mensal,2766,55.59
+tipo_contrato,Categórica,Anual,1197,24.06
+tipo_contrato,Categórica,Bienal,1013,20.36
+forma_pagamento,Categórica,Boleto,1977,39.73
+forma_pagamento,Categórica,Cartão,1729,34.75
+forma_pagamento,Categórica,Pix,1270,25.52
+fibra_optica,Binária,Sim (1),2826,56.79
+fibra_optica,Binária,Não (0),2150,43.21
+debito_automatico,Binária,Não (0),3003,60.35
+debito_automatico,Binária,Sim (1),1973,39.65

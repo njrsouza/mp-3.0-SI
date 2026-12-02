@@ -1,0 +1,100 @@
+{
+  "input_file": "C:\\Users\\njrso\\Desktop\\SI\\mp3\\clustering_churn\\data\\input\\churn_imputed.csv",
+  "total_rows_input": 4990,
+  "cohort_counts_input": {
+    "principal": 4976,
+    "novos": 14
+  },
+  "selected_cohort": "principal",
+  "rows_after_cohort_filter": 4976,
+  "excluded_new_customers": 14,
+  "authorized_predictors": [
+    "tempo_cliente_meses",
+    "mensalidade_rs",
+    "atrasos_6m",
+    "chamados_30d",
+    "chamados_60d",
+    "chamados_90d",
+    "tipo_contrato",
+    "forma_pagamento",
+    "fibra_optica",
+    "debito_automatico"
+  ],
+  "numeric_columns": [
+    "tempo_cliente_meses",
+    "mensalidade_rs",
+    "atrasos_6m",
+    "chamados_30d",
+    "chamados_60d",
+    "chamados_90d"
+  ],
+  "categorical_columns": [
+    "tipo_contrato",
+    "forma_pagamento"
+  ],
+  "binary_columns": [
+    "fibra_optica",
+    "debito_automatico"
+  ],
+  "removed_columns": [
+    "id_cliente",
+    "data_corte",
+    "data_aquisicao_cliente",
+    "data_ocorrencia_churn",
+    "tempo_cliente_dias",
+    "coorte",
+    "churn",
+    "status_suporte",
+    "exposicao_completa_30d",
+    "exposicao_completa_60d",
+    "exposicao_completa_90d",
+    "source_rows",
+    "partition",
+    "imputed_tempo_cliente_meses",
+    "imputed_mensalidade_rs",
+    "imputed_atrasos_6m",
+    "imputed_chamados_30d",
+    "imputed_chamados_60d",
+    "imputed_chamados_90d",
+    "imputed_tipo_contrato",
+    "imputed_forma_pagamento",
+    "imputed_fibra_optica",
+    "imputed_debito_automatico"
+  ],
+  "churn_removed": true,
+  "churn_date_removed": true,
+  "nulls_in_clean_dataset": 0,
+  "views_shapes": {
+    "numeric_scaled": [
+      4976,
+      6
+    ],
+    "numeric_incremental_scaled": [
+      4976,
+      6
+    ],
+    "mixed_encoded_zscore": [
+      4976,
+      14
+    ],
+    "mixed_encoded_minmax": [
+      4976,
+      14
+    ],
+    "kprototypes_native": [
+      4976,
+      10
+    ]
+  },
+  "kprototypes_categorical_indices": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "generated_figures": [
+    "reports\\figures\\etapa1_escalas_antes_depois.png",
+    "reports\\figures\\etapa1_correlacao_chamados.png"
+  ],
+  "exported_base_csv": "data\\processed\\churn_unsupervised_base.csv"
+}

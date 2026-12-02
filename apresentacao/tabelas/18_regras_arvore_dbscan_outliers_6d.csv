@@ -1,0 +1,6 @@
+regra_id,cluster_predito,profundidade,n_clientes,cobertura_pct,pureza_pct,condicoes_se,regra_se_entao,distribuicao_folha
+R01,Cluster Denso,2,4352,87.46,96.67,chamados_60d <= 2.50 E atrasos_6m <= 3.50,SE chamados_60d <= 2.50 E atrasos_6m <= 3.50 ENTÃO Cluster Denso,"{""Cluster Denso"": 4207, ""Outlier / Ruído (-1)"": 145}"
+R02,Cluster Denso,3,336,6.75,74.4,chamados_60d > 2.50 E chamados_30d <= 2.50 E chamados_90d <= 4.50,SE chamados_60d > 2.50 E chamados_30d <= 2.50 E chamados_90d <= 4.50 ENTÃO Cluster Denso,"{""Cluster Denso"": 250, ""Outlier / Ruído (-1)"": 86}"
+R03,Outlier / Ruído (-1),2,125,2.51,100.0,chamados_60d > 2.50 E chamados_30d > 2.50,SE chamados_60d > 2.50 E chamados_30d > 2.50 ENTÃO Outlier / Ruído (-1),"{""Cluster Denso"": 0, ""Outlier / Ruído (-1)"": 125}"
+R04,Outlier / Ruído (-1),3,107,2.15,80.37,chamados_60d > 2.50 E chamados_30d <= 2.50 E chamados_90d > 4.50,SE chamados_60d > 2.50 E chamados_30d <= 2.50 E chamados_90d > 4.50 ENTÃO Outlier / Ruído (-1),"{""Cluster Denso"": 21, ""Outlier / Ruído (-1)"": 86}"
+R05,Outlier / Ruído (-1),2,56,1.13,100.0,chamados_60d <= 2.50 E atrasos_6m > 3.50,SE chamados_60d <= 2.50 E atrasos_6m > 3.50 ENTÃO Outlier / Ruído (-1),"{""Cluster Denso"": 0, ""Outlier / Ruído (-1)"": 56}"

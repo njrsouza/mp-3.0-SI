@@ -1,0 +1,5 @@
+k,init,gamma,n_seeds,cost_mean,cost_std,silhouette_gower_mean,ari_stability_mean,ari_stability_min
+5,Cao,0.5,5,19258.65,118.32,0.0785,0.545,0.3969
+5,Cao,1.0,5,23227.02,187.0,0.0826,0.5543,0.3942
+5,Huang,0.5,5,19162.08,124.83,0.0803,0.7223,0.571
+5,Huang,1.0,5,23049.8,75.77,0.0913,0.5616,0.432
