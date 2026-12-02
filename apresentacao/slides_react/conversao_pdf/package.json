@@ -1,0 +1,13 @@
+{
+  "name": "mp3-conversao-pdf",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fluxo isolado de conversão da saída HTML + React compilada para PDF 1920x1080 com auditoria automática de layout.",
+  "scripts": {
+    "converter": "node scripts/converter_para_pdf.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.49.1"
+  }
+}

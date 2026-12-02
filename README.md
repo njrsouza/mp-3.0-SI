@@ -26,12 +26,15 @@ Aplicar e comparar **K-Means**, **K-Prototypes** e **DBSCAN** de forma **100% n�
 
 ```text
 clustering_churn/
-├── apresentacao/                   # Kit completo para criação dos slides (sem PPT/PDF final)
+├── apresentacao/                   # Materiais completos e slides HTML + React -> PDF
 │   ├── GUIA_APRESENTACAO.md        # Guia completo do projeto + roteiro sequencial (26 slides)
 │   ├── checklist_requisitos_professor.md
 │   ├── graficos/                   # 22 gráficos PNG em alta resolução numerados (01_ a 22_)
 │   ├── tabelas/                    # 18 tabelas CSV numeradas (01_ a 18_)
-│   └── resumo_por_integrante/      # Roteiros individuais: integrante_1.md .. integrante_5.md
+│   ├── resumo_por_integrante/      # Roteiros individuais: integrante_1.md .. integrante_5.md
+│   └── slides_react/               # Pasta isolada da apresentação em HTML + React e conversão PDF
+│       ├── geracao_slides/         # Fluxo de geração dos slides (HTML + React + Vite)
+│       └── conversao_pdf/          # Fluxo isolado de conversão para PDF 1920x1080 (Playwright)
 ├── notebooks/
 │   └── miniprojeto3_clustering_churn.ipynb  # Notebook consolidado, executado e auditado
 ├── data/

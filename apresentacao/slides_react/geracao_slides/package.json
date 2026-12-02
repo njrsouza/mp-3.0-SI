@@ -1,0 +1,23 @@
+{
+  "name": "mp3-geracao-slides",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fluxo de geração dos slides HTML + React (Vite) do Mini-Projeto 3 — Clustering (CIn/UFPE).",
+  "scripts": {
+    "graficos": "node scripts/sincronizar_graficos.mjs",
+    "dev": "node scripts/sincronizar_graficos.mjs && vite",
+    "build": "node scripts/sincronizar_graficos.mjs && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/inter": "^5.1.1",
+    "@fontsource/jetbrains-mono": "^5.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

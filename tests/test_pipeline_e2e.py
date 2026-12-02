@@ -37,13 +37,9 @@ def test_notebook_executed_cleanly_without_errors():
             assert out.output_type != "error", f"Erro na célula {idx}: {out.get('evalue')}"
 
 
-def test_presentation_kit_is_complete_and_has_no_ppt_or_pdf():
+def test_presentation_kit_and_react_pdf_pipeline_are_complete():
     pres_dir = PROJECT_ROOT / "apresentacao"
     assert pres_dir.exists()
-
-    # Usuário pediu explicitamente para NÃO gerar o slide final (PPT/PDF)
-    forbidden_slides = list(pres_dir.rglob("*.pptx")) + list(pres_dir.rglob("*.ppt")) + list(pres_dir.rglob("*.pdf"))
-    assert len(forbidden_slides) == 0, f"Não deveria gerar slides finais: {forbidden_slides}"
 
     guia = pres_dir / "GUIA_APRESENTACAO.md"
     checklist = pres_dir / "checklist_requisitos_professor.md"
@@ -58,9 +54,19 @@ def test_presentation_kit_is_complete_and_has_no_ppt_or_pdf():
 
     graficos = list((pres_dir / "graficos").glob("*.png"))
     tabelas = list((pres_dir / "tabelas").glob("*.csv"))
-    assert len(graficos) >= 12
-    assert len(tabelas) >= 8
+    assert len(graficos) >= 22
+    assert len(tabelas) >= 18
 
-    # Garante que todas as imagens citadas no guia existem em apresentacao/graficos/
     for g in graficos:
         assert g.stat().st_size > 10_000, f"Gráfico suspeito/vazio: {g}"
+
+    # Verifica a pasta separada dos slides HTML + React com subpastas distintas
+    slides_root = pres_dir / "slides_react"
+    geracao_dir = slides_root / "geracao_slides"
+    conversao_dir = slides_root / "conversao_pdf"
+    assert (geracao_dir / "dist" / "index.html").exists(), "Saída compilada HTML+React ausente."
+    assert (conversao_dir / "scripts" / "converter_para_pdf.mjs").exists()
+
+    pdf_final = conversao_dir / "saida" / "Apresentacao_MiniProjeto3_Clustering_SI.pdf"
+    assert pdf_final.exists(), "PDF final não encontrado em conversao_pdf/saida/."
+    assert pdf_final.stat().st_size > 500_000, "PDF final suspeitamente pequeno."

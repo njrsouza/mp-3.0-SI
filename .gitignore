@@ -3,6 +3,10 @@
 venv/
 env/
 
+# Dependências Node.js (slides HTML + React)
+node_modules/
+apresentacao/slides_react/conversao_pdf/saida/auditoria/
+
 # Caches e temporários Python / Pytest / Jupyter
 __pycache__/
 *.py[cod]
